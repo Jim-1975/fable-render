@@ -1,0 +1,12 @@
+{
+    "version":  "1.0.0",
+    "name":  "fable",
+    "description":  "概念寓言 · 每日一篇寓言",
+    "scripts":  {
+                    "start":  "node server.js"
+                },
+    "engines":  {
+                    "node":  "\u003e=18"
+                },
+    "main":  "server.js"
+}
