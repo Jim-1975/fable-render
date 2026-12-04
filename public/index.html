@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="auto">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#0B0B0C" media="(prefers-color-scheme: dark)" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="概念寓言" />
+<meta name="format-detection" content="telephone=no" />
+<title>概念寓言</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+<!-- 背景：液态玻璃的底衬 -->
+<div class="bg">
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+  <div class="orb orb-c"></div>
+  <div class="grain"></div>
+</div>
+
+<div id="app" class="app">
+
+  <!-- ============ 顶栏 ============ -->
+  <header class="topbar glass" id="topbar">
+    <button class="icon-btn" id="btnBack" aria-label="返回" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+    </button>
+    <div class="topbar-title" id="topTitle">今天</div>
+    <button class="icon-btn" id="btnMore" aria-label="设置">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="5.5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="18.5" r="1.6"/>
+      </svg>
+    </button>
+  </header>
+
+  <main id="view" class="view"></main>
+
+  <!-- ============ 底部标签栏 ============ -->
+  <nav class="tabbar glass" id="tabbar">
+    <button class="tab is-active" data-tab="today">
+      <svg viewBox="0 0 24 24"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H11v16H5.5A2.5 2.5 0 0 1 3 17.5z"/><path d="M21 6.5A2.5 2.5 0 0 0 18.5 4H13v16h5.5A2.5 2.5 0 0 0 21 17.5z"/></svg>
+      <span>今天</span>
+    </button>
+    <button class="tab" data-tab="history">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.4V12l3.2 2"/></svg>
+      <span>往期</span>
+    </button>
+    <button class="tab" data-tab="notes">
+      <svg viewBox="0 0 24 24"><path d="M6 3.5h9l4 4V20.5H6z"/><path d="M9 9.5h7M9 13h7M9 16.5h4"/></svg>
+      <span>见解本</span>
+    </button>
+    <button class="tab" data-tab="settings">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.1"/><path d="M12 2.8v2.4M12 18.8v2.4M4.5 12H2.1M21.9 12h-2.4M6.7 6.7 5 5M19 19l-1.7-1.7M6.7 17.3 5 19M19 5l-1.7 1.7"/></svg>
+      <span>设置</span>
+    </button>
+  </nav>
+</div>
+
+<!-- ============ 弹层：通用底部抽屉 ============ -->
+<div class="sheet-wrap" id="sheetWrap" hidden>
+  <div class="sheet-scrim" id="sheetScrim"></div>
+  <div class="sheet glass" role="dialog" aria-modal="true" id="sheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-body" id="sheetBody"></div>
+  </div>
+</div>
+
+<!-- ============ 吐司 ============ -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="./app.js"></script>
+</body>
+</html>
